@@ -1,0 +1,12 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+lazy/
+*.swp
+Session.vim
+*.bak
+*.old
+README.md
+LICENSE
+COPYING
+!/README.md
